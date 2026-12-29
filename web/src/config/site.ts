@@ -10,5 +10,5 @@ export const HERO_IMAGE_PATH = "/images/hero-okazaki.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
   "乙川と岡崎城、桜を望む岡崎市らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-22";
-export const NEXT_UPDATE = "2026-12-29";
+export const LAST_UPDATED = "2026-12-29";
+export const NEXT_UPDATE = "2027-01-05";
